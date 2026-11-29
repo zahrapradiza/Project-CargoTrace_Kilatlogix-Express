@@ -25,7 +25,7 @@ class AppServiceProvider extends ServiceProvider
     {
         Gate::policy(Shipment::class, ShipmentPolicy::class);
 
-        if ($this->app->environment('production') || request()->header('x-forwarded-proto') === 'https' || env('FORCE_HTTPS', false)) {
+        if (! $this->app->environment('local')) {
             \Illuminate\Support\Facades\URL::forceScheme('https');
         }
     }

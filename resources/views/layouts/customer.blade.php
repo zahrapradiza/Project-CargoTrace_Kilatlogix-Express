@@ -51,7 +51,7 @@
                     <div class="text-xs font-semibold text-white">{{ auth()->user()->name }}</div>
                     <div class="text-[11px] text-slate-400">{{ auth()->user()->company_name ?: 'Valued Customer' }}</div>
                 </div>
-                <form method="POST" action="{{ route('logout') }}">
+                <form method="POST" action="/logout">
                     @csrf
                     <button type="submit" class="px-3.5 py-1.5 rounded-lg bg-[#FF5500] hover:bg-orange-600 text-xs font-bold text-white transition">
                         Sign Out

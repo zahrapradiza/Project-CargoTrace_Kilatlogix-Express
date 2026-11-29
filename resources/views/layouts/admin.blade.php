@@ -69,7 +69,7 @@
             <div class="text-xs text-slate-400">Signed in as</div>
             <div class="text-sm font-semibold text-white truncate">{{ auth()->user()->name }}</div>
             <div class="text-xs text-indigo-400 uppercase font-bold mb-3">{{ auth()->user()->role }}</div>
-            <form method="POST" action="{{ route('logout') }}">
+            <form method="POST" action="/logout">
                 @csrf
                 <button type="submit" class="w-full py-2 px-3 rounded-lg bg-slate-800 hover:bg-rose-600/90 text-xs font-semibold text-slate-200 transition">
                     Sign Out

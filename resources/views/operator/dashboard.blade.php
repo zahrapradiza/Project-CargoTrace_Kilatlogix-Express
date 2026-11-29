@@ -93,7 +93,7 @@
                 <h3 class="font-black text-slate-900">Quick Waybill Registration</h3>
                 <a href="{{ route('shipments.create') }}" class="text-xs font-bold text-sky-700 hover:underline">Full Form + Items &rarr;</a>
             </div>
-            <form method="POST" action="{{ route('shipments.store') }}" class="space-y-3 text-xs">
+            <form method="POST" action="/shipments" class="space-y-3 text-xs">
                 @csrf
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                     <div>

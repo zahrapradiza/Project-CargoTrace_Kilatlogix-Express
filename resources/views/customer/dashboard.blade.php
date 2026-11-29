@@ -11,7 +11,7 @@
                 <h1 class="text-2xl sm:text-3xl font-black">Welcome back, {{ auth()->user()->name }}</h1>
                 <p class="text-slate-300 text-sm mt-1">Track your active air, ocean, and express cargo shipments with real-time map & weather telemetry.</p>
             </div>
-            <form method="GET" action="{{ route('customer.dashboard') }}" class="flex gap-2 w-full lg:w-96">
+            <form method="GET" action="/customer/dashboard" class="flex gap-2 w-full lg:w-96">
                 <input type="text" name="search" value="{{ $search }}" placeholder="Search your waybill (e.g. KLX-2026-...)"
                     class="flex-1 px-4 py-2.5 rounded-xl bg-white text-slate-900 text-sm font-semibold focus:outline-none focus:ring-2 focus:ring-[#FF5500]">
                 <button type="submit" class="px-5 py-2.5 rounded-xl bg-[#FF5500] hover:bg-orange-600 text-white font-bold text-sm transition">
@@ -85,7 +85,7 @@
             <div class="flex items-center justify-between mb-4">
                 <h2 class="font-black text-slate-900">Notifications @if($unreadCount > 0)<span class="text-[#FF5500]">({{ $unreadCount }})</span>@endif</h2>
                 @if($unreadCount > 0)
-                    <form method="POST" action="{{ route('customer.notifications.read-all') }}">
+                    <form method="POST" action="/customer/notifications/read-all">
                         @csrf
                         <button type="submit" class="text-xs font-bold text-[#FF5500] hover:underline">Mark all read</button>
                     </form>

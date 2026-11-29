@@ -4,7 +4,7 @@
 @section('header', 'Register New Shipment Waybill')
 
 @section('content')
-    <form method="POST" action="{{ route('shipments.store') }}" class="bg-white rounded-2xl border border-slate-200 p-8 shadow-sm max-w-4xl">
+    <form method="POST" action="/shipments" class="bg-white rounded-2xl border border-slate-200 p-8 shadow-sm max-w-4xl">
         @csrf
         <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-sm mb-6">
             <div>

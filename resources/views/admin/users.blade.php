@@ -8,7 +8,7 @@
         <!-- Create User Form -->
         <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm h-fit">
             <h3 class="font-bold text-slate-900 mb-4">Create Platform Account</h3>
-            <form method="POST" action="{{ route('admin.users.store') }}" class="space-y-3 text-sm">
+            <form method="POST" action="/admin/users" class="space-y-3 text-sm">
                 @csrf
                 <div>
                     <label class="block text-xs font-bold text-slate-600 mb-1">Full Name</label>

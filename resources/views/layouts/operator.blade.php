@@ -49,7 +49,7 @@
             <div class="text-xs text-teal-300">Hub Officer</div>
             <div class="text-sm font-semibold truncate">{{ auth()->user()->name }}</div>
             <div class="text-xs text-sky-300 uppercase font-bold mb-3">{{ auth()->user()->role }}</div>
-            <form method="POST" action="{{ route('logout') }}">
+            <form method="POST" action="/logout">
                 @csrf
                 <button type="submit" class="w-full py-2 px-3 rounded-lg bg-teal-900/80 hover:bg-rose-600 text-xs font-semibold text-white transition">
                     End Shift & Sign Out

@@ -19,7 +19,7 @@
         <div class="p-8">
             @include('partials.flash')
 
-            <form method="POST" action="{{ route('login.attempt') }}" class="space-y-4">
+            <form method="POST" action="/login" class="space-y-4">
                 @csrf
                 <div>
                     <label class="block text-xs font-bold text-slate-700 mb-1">Email Address</label>

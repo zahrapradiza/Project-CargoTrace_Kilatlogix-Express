@@ -18,7 +18,7 @@
                 <div id="geocode-status" class="text-[11px] text-indigo-700 mt-1"></div>
             </div>
 
-            <form method="POST" action="{{ route('admin.locations.store') }}" class="space-y-3 text-sm">
+            <form method="POST" action="/admin/locations" class="space-y-3 text-sm">
                 @csrf
                 <div>
                     <label class="block text-xs font-bold text-slate-600 mb-1">Location Code</label>

@@ -61,7 +61,7 @@
                 Enter your Airwaybill / Shipment Number (e.g. <code class="text-orange-300 font-mono">KLX-2026-0001</code>) to inspect live coordinates, ETA delay evaluation, and checkpoint history.
             </p>
 
-            <form method="GET" action="{{ route('public.track') }}" class="flex flex-col sm:flex-row gap-3 max-w-2xl mx-auto">
+            <form method="GET" action="/track" class="flex flex-col sm:flex-row gap-3 max-w-2xl mx-auto">
                 <input type="text" name="awb" value="{{ $awb }}" placeholder="Enter Waybill Number (e.g. KLX-2026-0001)"
                     class="flex-1 px-5 py-3.5 rounded-xl bg-white text-slate-900 font-semibold placeholder-slate-400 focus:outline-none focus:ring-4 focus:ring-orange-500/40 shadow-lg" required>
                 <button type="submit" class="px-7 py-3.5 rounded-xl bg-[#FF5500] hover:bg-orange-600 text-white font-black tracking-wide shadow-lg shadow-orange-600/30 transition">
